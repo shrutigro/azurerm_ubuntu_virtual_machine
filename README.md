@@ -1,0 +1,1 @@
+# azurerm_ubuntu_virtual_machine
